@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROBOPUTRA | FK Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="videos.html">Video Lessons</a></li>
+                <li><a href="simulator.html" class="active">FK Simulator</a></li>
+                <li><a href="concepts.html">FK Explained</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="simulator-hero">
+            <p class="section-tag">INTERACTIVE LEARNING LAB</p>
+            <h1>Forward Kinematics Simulator</h1>
+            <p>
+                Experiment with a two-link robotic arm.
+                Adjust its joint angles and link lengths to discover
+                how they affect the end-effector position.
+            </p>
+        </section>
+
+        <!-- Simulator Workspace -->
+        <section class="simulator-workspace">
+
+            <!-- Robot Visualization -->
+            <div class="robot-panel">
+                <div class="panel-heading">
+                    <div>
+                        <span class="level-label">LIVE SIMULATION</span>
+                        <h2>2-Link Planar Robot Arm</h2>
+                    </div>
+                    <span class="live-indicator">● LIVE</span>
+                </div>
+
+                <div class="robot-canvas-wrapper">
+                    <canvas id="robotCanvas" width="700" height="500">
+                        Your browser does not support Canvas.
+                    </canvas>
+                </div>
+
+                <div class="robot-legend">
+                    <span><i class="legend-base"></i> Base</span>
+                    <span><i class="legend-link-one"></i> Link 1</span>
+                    <span><i class="legend-link-two"></i> Link 2</span>
+                    <span><i class="legend-end"></i> End-effector</span>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <div class="control-panel">
+                <span class="level-label">ROBOT CONFIGURATION</span>
+                <h2>Adjust Parameters</h2>
+
+                <!-- Joint 1 -->
+                <div class="control-group">
+                    <div class="control-label">
+                        <label for="theta1">Joint 1 Angle (θ₁)</label>
+                        <strong id="theta1Value">45°</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="theta1"
+                        min="-180"
+                        max="180"
+                        value="45"
+                        step="1"
+                    />
+
+                    <div class="range-labels">
+                        <span>-180°</span>
+                        <span>180°</span>
+                    </div>
+                </div>
+
+                <!-- Joint 2 -->
+                <div class="control-group">
+                    <div class="control-label">
+                        <label for="theta2">Joint 2 Angle (θ₂)</label>
+                        <strong id="theta2Value">60°</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="theta2"
+                        min="-180"
+                        max="180"
+                        value="60"
+                        step="1"
+                    />
+
+                    <div class="range-labels">
+                        <span>-180°</span>
+                        <span>180°</span>
+                    </div>
+                </div>
+
+                <!-- Link 1 -->
+                <div class="control-group">
+                    <div class="control-label">
+                        <label for="link1">Link 1 Length (L₁)</label>
+                        <strong id="link1Value">150</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="link1"
+                        min="50"
+                        max="200"
+                        value="150"
+                        step="5"
+                    />
+
+                    <div class="range-labels">
+                        <span>50 units</span>
+                        <span>200 units</span>
+                    </div>
+                </div>
+
+                <!-- Link 2 -->
+                <div class="control-group">
+                    <div class="control-label">
+                        <label for="link2">Link 2 Length (L₂)</label>
+                        <strong id="link2Value">120</strong>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="link2"
+                        min="50"
+                        max="200"
+                        value="120"
+                        step="5"
+                    />
+
+                    <div class="range-labels">
+                        <span>50 units</span>
+                        <span>200 units</span>
+                    </div>
+                </div>
+
+                <button id="resetButton" class="btn btn-primary reset-button">
+                    Reset Simulation
+                </button>
+            </div>
+        </section>
+
+        <!-- Calculated Results -->
+        <section class="results-section">
+            <div class="results-heading">
+                <span class="level-label">FORWARD KINEMATICS OUTPUT</span>
+                <h2>End-Effector Position</h2>
+                <p>
+                    The coordinates are calculated automatically
+                    based on your selected joint angles and link lengths.
+                </p>
+            </div>
+
+            <div class="results-grid">
+                <div class="result-card">
+                    <span>X COORDINATE</span>
+                    <strong id="xPosition">0.00</strong>
+                    <small>Horizontal position</small>
+                </div>
+
+                <div class="result-card">
+                    <span>Y COORDINATE</span>
+                    <strong id="yPosition">0.00</strong>
+                    <small>Vertical position</small>
+                </div>
+
+                <div class="result-card">
+                    <span>END-EFFECTOR REACH</span>
+                    <strong id="reachPosition">0.00</strong>
+                    <small>Distance from base</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Equations -->
+        <section class="simulator-equations">
+            <span class="level-label">THE MATHEMATICS</span>
+            <h2>How Does the Simulator Calculate?</h2>
+
+            <div class="equation">
+                x = L₁ cos(θ₁) + L₂ cos(θ₁ + θ₂)
+            </div>
+
+            <div class="equation">
+                y = L₁ sin(θ₁) + L₂ sin(θ₁ + θ₂)
+            </div>
+
+            <p>
+                The simulator converts angles from degrees to radians
+                before applying JavaScript's trigonometric functions.
+                The second link's orientation is the sum of both joint angles.
+            </p>
+        </section>
+
+        <!-- Learning Challenge -->
+        <section class="simulator-challenge">
+            <p class="section-tag">TRY IT YOURSELF</p>
+            <h2>Experiment with the Robot</h2>
+
+            <div class="challenge-grid">
+                <div>
+                    <strong>Challenge 1</strong>
+                    <p>Set both joint angles to 0°. Observe the robot arm.</p>
+                </div>
+
+                <div>
+                    <strong>Challenge 2</strong>
+                    <p>Set θ₁ to 90° and θ₂ to 0°. What happens to the arm?</p>
+                </div>
+
+                <div>
+                    <strong>Challenge 3</strong>
+                    <p>Increase both link lengths. How does the end-effector position change?</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <p>
+            An Interactive Learning Platform for Forward Kinematics
+        </p>
+
+        <p>
+            CSC4702/CCS4702 |
+            ROBOTIC SYSTEM DEVELOPMENT SEM1 2026/2027 
+        </p>
+
+        <p class="copyright">
+            © 2026 ROBOPUTRA. Educational Group Project.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROBOPUTRA | Video Lessons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="videos.html" class="active">Video Lessons</a></li>
+                <li><a href="simulator.html">FK Simulator</a></li>
+                <li><a href="concepts.html">FK Explained</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="video-hero">
+            <p class="section-tag">LEARN AT YOUR OWN LEVEL</p>
+            <h1>Explore Forward Kinematics</h1>
+            <p>
+                Discover how robots move through our video lessons.
+                Start with the fundamentals or explore the mathematics
+                behind robotic movement.
+            </p>
+        </section>
+
+        <!-- Learning Level Navigation -->
+        <section class="video-level-nav">
+            <a href="#video1">01 Beginner</a>
+            <a href="#video2">02 Intermediate</a>
+            <a href="#video3">03 Advanced</a>
+        </section>
+
+        <!-- Beginner Lesson -->
+        <section class="video-lesson" id="video1">
+            <div class="video-info">
+                <span class="level-label">LEVEL 01 · BEGINNER</span>
+                <h2>Junior Learners</h2>
+                <p>
+                    An introduction to Forward Kinematics for learners
+                    aged 13–15. Discover the basic idea of robot joints,
+                    links, and how a robot arm moves.
+                </p>
+                <ul>
+                    <li>What is a robot arm?</li>
+                    <li>Understanding links and joints</li>
+                    <li>How robot movement works</li>
+                </ul>
+            </div>
+
+            <div class="video-player">
+                <video controls preload="metadata">
+                    <source src="assets/videos/junior.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+        </section>
+
+        <!-- Intermediate Lesson -->
+        <section class="video-lesson reverse" id="video2">
+            <div class="video-info">
+                <span class="level-label">LEVEL 02 · INTERMEDIATE</span>
+                <h2>High School Learners</h2>
+                <p>
+                    Explore the mathematical concepts behind Forward
+                    Kinematics and understand how joint angles and
+                    link lengths determine the robot's position.
+                </p>
+                <ul>
+                    <li>Joint angles and link lengths</li>
+                    <li>Trigonometric relationships</li>
+                    <li>Step-by-step FK calculations</li>
+                </ul>
+            </div>
+
+            <div class="video-player">
+                <video controls preload="metadata">
+                    <source src="assets/videos/high-school.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+        </section>
+
+        <!-- Advanced Lesson -->
+        <section class="video-lesson" id="video3">
+            <div class="video-info">
+                <span class="level-label">LEVEL 03 · ADVANCED</span>
+                <h2>Undergraduate & Professional</h2>
+                <p>
+                    Examine Forward Kinematics in greater technical
+                    detail through mathematical formulations, matrix
+                    representations, and robotic applications.
+                </p>
+                <ul>
+                    <li>Forward Kinematics equations</li>
+                    <li>Transformation matrices</li>
+                    <li>Technical calculations and applications</li>
+                </ul>
+            </div>
+
+            <div class="video-player">
+                <video controls preload="metadata">
+                    <source src="assets/videos/undergraduate.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+        </section>
+
+        <!-- Combined Video -->
+        <section class="combined-video">
+            <p class="section-tag">COMPLETE LEARNING RESOURCE</p>
+            <h2>Watch the Combined Project Video</h2>
+            <p>
+                Prefer watching all the lessons in one place?
+                View the combined video presentation below.
+            </p>
+
+            <div class="youtube-container">
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/0g2z8YkIGxQ"
+                    title="ROBOPUTRA Combined Robotics Project Video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Next Step -->
+        <section class="video-next">
+            <h2>Ready to explore robot movement?</h2>
+            <p>Apply what you have learned using our interactive simulator.</p>
+            <a href="simulator.html" class="btn btn-primary">
+                Explore FK Simulator
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <p>
+            An Interactive Learning Platform for Forward Kinematics
+        </p>
+
+        <p>
+            CSC4702/CCS4702 |
+            ROBOTIC SYSTEM DEVELOPMENT SEM1 2026/2027 
+        </p>
+
+        <p class="copyright">
+            © 2026 ROBOPUTRA. Educational Group Project.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

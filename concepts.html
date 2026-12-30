@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROBOPUTRA | FK Explained</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="videos.html">Video Lessons</a></li>
+                <li><a href="simulator.html">FK Simulator</a></li>
+                <li><a href="concepts.html" class="active">FK Explained</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="concept-hero">
+            <p class="section-tag">UNDERSTAND THE SCIENCE OF MOVEMENT</p>
+            <h1>Forward Kinematics Explained</h1>
+            <p>
+                Learn how a robot calculates the position and orientation
+                of its end-effector using joint variables and link dimensions.
+            </p>
+        </section>
+
+        <!-- Introduction -->
+        <section class="concept-section">
+            <div class="concept-heading">
+                <span class="level-label">01 · THE FUNDAMENTALS</span>
+                <h2>What is Forward Kinematics?</h2>
+            </div>
+
+            <p class="concept-description">
+                Forward Kinematics is the process of determining the position
+                and orientation of a robot's end-effector based on the known
+                joint parameters and dimensions of its links.
+            </p>
+
+            <div class="concept-flow">
+                <div class="flow-card">
+                    <span>01</span>
+                    <h3>Joint Angles</h3>
+                    <p>Define how much each joint rotates.</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-card">
+                    <span>02</span>
+                    <h3>Link Lengths</h3>
+                    <p>Define the dimensions between joints.</p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="flow-card">
+                    <span>03</span>
+                    <h3>End-Effector</h3>
+                    <p>Calculate the final position of the robot arm.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Robot Terminology -->
+        <section class="concept-section concept-alt">
+            <div class="concept-heading">
+                <span class="level-label">02 · ROBOT ARM COMPONENTS</span>
+                <h2>Know Your Robot Arm</h2>
+                <p>
+                    A simple robotic arm consists of connected links and
+                    joints that allow it to move.
+                </p>
+            </div>
+
+            <div class="terminology-grid">
+                <article class="term-card">
+                    <div class="term-symbol">↗</div>
+                    <h3>Link</h3>
+                    <p>
+                        A rigid component connecting two joints.
+                        Its length affects the robot's reachable position.
+                    </p>
+                </article>
+
+                <article class="term-card">
+                    <div class="term-symbol">⟳</div>
+                    <h3>Joint</h3>
+                    <p>
+                        A connection that allows movement between links.
+                        A revolute joint provides rotational motion.
+                    </p>
+                </article>
+
+                <article class="term-card">
+                    <div class="term-symbol">●</div>
+                    <h3>End-Effector</h3>
+                    <p>
+                        The tool or device attached to the end of a robot arm,
+                        such as a gripper.
+                    </p>
+                </article>
+
+                <article class="term-card">
+                    <div class="term-symbol">⌖</div>
+                    <h3>Base Frame</h3>
+                    <p>
+                        The reference coordinate system used to describe
+                        the robot arm's position.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Beginner -->
+        <section class="concept-section">
+            <div class="concept-heading">
+                <span class="level-label">03 · LEVEL 01 · BEGINNER</span>
+                <h2>Understanding Robot Movement</h2>
+            </div>
+
+            <div class="learning-card">
+                <div>
+                    <h3>How does a robot arm move?</h3>
+                    <p>
+                        Imagine your arm reaching for an object. Your shoulder
+                        and elbow act like joints, while your upper arm and
+                        forearm act like links.
+                    </p>
+                    <p>
+                        A robotic arm works in a similar way. When its joints
+                        rotate, the links change position and move the
+                        end-effector.
+                    </p>
+                </div>
+
+                <div class="analogy-box">
+                    <span class="analogy-icon">💡</span>
+                    <h3>Think About It</h3>
+                    <p>
+                        If you bend your elbow while keeping your shoulder
+                        still, does your hand stay in the same position?
+                        No! The movement of your joints changes the position
+                        of your hand.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intermediate -->
+        <section class="concept-section concept-alt">
+            <div class="concept-heading">
+                <span class="level-label">04 · LEVEL 02 · INTERMEDIATE</span>
+                <h2>The Mathematics Behind FK</h2>
+                <p>
+                    Consider a two-link planar robotic arm with two
+                    revolute joints, commonly called a 2R robot arm.
+                </p>
+            </div>
+
+            <div class="equation-card">
+                <h3>End-Effector Position</h3>
+
+                <div class="equation">
+                    x = L₁ cos(θ₁) + L₂ cos(θ₁ + θ₂)
+                </div>
+
+                <div class="equation">
+                    y = L₁ sin(θ₁) + L₂ sin(θ₁ + θ₂)
+                </div>
+
+                <div class="equation-legend">
+                    <p><strong>L₁</strong> = Length of the first link</p>
+                    <p><strong>L₂</strong> = Length of the second link</p>
+                    <p><strong>θ₁</strong> = First joint angle</p>
+                    <p><strong>θ₂</strong> = Second joint angle</p>
+                    <p><strong>(x, y)</strong> = End-effector coordinates</p>
+                </div>
+            </div>
+
+            <div class="calculation-card">
+                <h3>Example Calculation</h3>
+                <p>
+                    Given a two-link robotic arm with:
+                </p>
+
+                <ul>
+                    <li>L₁ = 4 units</li>
+                    <li>L₂ = 3 units</li>
+                    <li>θ₁ = 30°</li>
+                    <li>θ₂ = 60°</li>
+                </ul>
+
+                <p>Substitute the values into the equations:</p>
+
+                <div class="calculation-step">
+                    <strong>x-coordinate:</strong>
+                    <p>
+                        x = 4 cos(30°) + 3 cos(90°)
+                    </p>
+                    <p>
+                        x = 4(0.8660) + 3(0)
+                    </p>
+                    <p class="calculation-result">x ≈ 3.464 units</p>
+                </div>
+
+                <div class="calculation-step">
+                    <strong>y-coordinate:</strong>
+                    <p>
+                        y = 4 sin(30°) + 3 sin(90°)
+                    </p>
+                    <p>
+                        y = 4(0.5) + 3(1)
+                    </p>
+                    <p class="calculation-result">y = 5 units</p>
+                </div>
+
+                <p class="final-answer">
+                    Final position: (3.464, 5) units
+                </p>
+            </div>
+        </section>
+
+        <!-- Advanced -->
+        <section class="concept-section">
+            <div class="concept-heading">
+                <span class="level-label">05 · LEVEL 03 · ADVANCED</span>
+                <h2>Homogeneous Transformation Matrices</h2>
+                <p>
+                    Matrix representation provides a systematic way
+                    to describe the position and orientation of robotic
+                    links relative to a reference frame.
+                </p>
+            </div>
+
+            <div class="matrix-card">
+                <h3>Transformation Matrix for a 2D Revolute Joint</h3>
+
+                <div class="matrix-equation">
+                    T(θ, L) =
+                    <span class="matrix-bracket">
+                        <span>cos θ</span>
+                        <span>sin θ</span>
+                        <span>0</span>
+                        <span>−sin θ</span>
+                        <span>cos θ</span>
+                        <span>0</span>
+                        <span>0</span>
+                        <span>0</span>
+                        <span>1</span>
+                    </span>
+                </div>
+
+                <p>
+                    For a two-link robot, the overall transformation
+                    is obtained by multiplying the transformations
+                    of the individual links:
+                </p>
+
+                <div class="equation">
+                    T₀₂ = T₀₁ × T₁₂
+                </div>
+
+                <p>
+                    The resulting transformation describes the
+                    end-effector pose relative to the robot's base frame.
+                </p>
+            </div>
+
+            <div class="advanced-note">
+                <strong>Further learning:</strong>
+                In three-dimensional robotics, homogeneous transformation
+                matrices use a 4 × 4 representation to describe both
+                rotation and translation.
+            </div>
+        </section>
+
+        <!-- Summary -->
+        <section class="concept-summary">
+            <p class="section-tag">KEY TAKEAWAYS</p>
+            <h2>What Have We Learned?</h2>
+
+            <div class="summary-grid">
+                <div>Forward Kinematics calculates the end-effector pose.</div>
+                <div>Joint angles determine the robot's configuration.</div>
+                <div>Link lengths define the robot's geometry.</div>
+                <div>Equations and matrices describe robotic movement.</div>
+            </div>
+
+            <a href="simulator.html" class="btn btn-primary">
+                Try the Interactive FK Simulator
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <p>
+            An Interactive Learning Platform for Forward Kinematics
+        </p>
+
+        <p>
+            CSC4702/CCS4702 |
+            ROBOTIC SYSTEM DEVELOPMENT SEM1 2026/2027 
+        </p>
+
+        <p class="copyright">
+            © 2026 ROBOPUTRA. Educational Group Project.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

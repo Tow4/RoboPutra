@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ROBOPUTRA | Forward Kinematics</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="videos.html">Video Lessons</a></li>
+                <li><a href="simulator.html">FK Simulator</a></li>
+                <li><a href="concepts.html">FK Explained</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    INTERACTIVE ROBOTICS LEARNING PLATFORM
+                </span>
+
+                <h1>
+                    Understand How
+                    <span>Robots Move.</span>
+                </h1>
+
+                <p>
+                    Discover Forward Kinematics and explore
+                    how joint angles and link lengths determine
+                    the position of a robot arm.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="simulator.html" class="btn-primary">
+                        Explore FK Simulator →
+                    </a>
+
+                    <a href="videos.html" class="btn-secondary">
+                        Watch Video Lessons
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROBOT ARM ILLUSTRATION -->
+            <div class="hero-visual">
+
+                <div class="robot-label">
+                    TWO-LINK ROBOTIC ARM
+                </div>
+
+                <div class="robot-arm">
+
+                    <div class="arm-base"></div>
+
+                    <div class="arm-link arm-one"></div>
+
+                    <div class="joint joint-one"></div>
+
+                    <div class="arm-link arm-two"></div>
+
+                    <div class="joint joint-two"></div>
+
+                    <div class="end-effector"></div>
+
+                </div>
+
+                <p class="visual-caption">
+                    JOINT 1 → JOINT 2 → END-EFFECTOR
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION SECTION -->
+        <section class="intro-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    THE FUNDAMENTALS
+                </span>
+
+                <h2>What is Forward Kinematics?</h2>
+
+                <p>
+                    Forward Kinematics is the process of calculating
+                    the position and orientation of a robot's
+                    end-effector using its known joint parameters.
+                </p>
+
+            </div>
+
+
+            <div class="process-grid">
+
+                <article class="process-card">
+
+                    <div class="process-icon">01</div>
+
+                    <h3>Joint Angles</h3>
+
+                    <p>
+                        Determine the rotation angle
+                        of each robot joint.
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <div class="process-icon">02</div>
+
+                    <h3>Link Lengths</h3>
+
+                    <p>
+                        Identify the length of each
+                        connecting robot arm segment.
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <div class="process-icon">03</div>
+
+                    <h3>End-Effector Position</h3>
+
+                    <p>
+                        Calculate the final position
+                        of the robot's end-effector.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING LEVELS -->
+        <section class="levels-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    LEARNING PATHWAY
+                </span>
+
+                <h2>One Concept. Three Learning Levels.</h2>
+
+                <p>
+                    Explore Forward Kinematics through
+                    explanations designed for different audiences.
+                </p>
+
+            </div>
+
+
+            <div class="levels-grid">
+
+                <article class="level-card">
+
+                    <span class="level-number">LEVEL 01</span>
+
+                    <h3>Junior Learners</h3>
+
+                    <span class="level-tag">BEGINNER</span>
+
+                    <p>
+                        Discover how robot arms move and reach
+                        different positions through simple
+                        explanations and demonstrations.
+                    </p>
+
+                    <a href="videos.html#video1">
+                        Watch Video 01 →
+                    </a>
+
+                </article>
+
+
+                <article class="level-card">
+
+                    <span class="level-number">LEVEL 02</span>
+
+                    <h3>High School</h3>
+
+                    <span class="level-tag">INTERMEDIATE</span>
+
+                    <p>
+                        Understand joint angles, link lengths
+                        and mathematical calculations behind
+                        robot movement.
+                    </p>
+
+                    <a href="videos.html#video2">
+                        Watch Video 02 →
+                    </a>
+
+                </article>
+
+
+                <article class="level-card">
+
+                    <span class="level-number">LEVEL 03</span>
+
+                    <h3>Undergraduates & Professionals</h3>
+
+                    <span class="level-tag">ADVANCED</span>
+
+                    <p>
+                        Explore mathematical modelling,
+                        transformation matrices and
+                        technical applications of FK.
+                    </p>
+
+                    <a href="videos.html#video3">
+                        Watch Video 03 →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTERACTIVE LAB PROMOTION -->
+        <section class="lab-section">
+
+            <div class="lab-content">
+
+                <span class="eyebrow">
+                    LEARN BY EXPERIMENTING
+                </span>
+
+                <h2>Bring Robotics to Life.</h2>
+
+                <p>
+                    What happens when a robot's joint angle changes?
+                    Experiment with the FK simulator and observe
+                    how the end-effector moves.
+                </p>
+
+                <a href="simulator.html" class="btn-primary">
+                    Enter Interactive Lab →
+                </a>
+
+            </div>
+
+
+            <div class="lab-visual">
+
+                <span>θ₁</span>
+                <span>θ₂</span>
+
+                <strong>FK</strong>
+
+                <small>
+                    INPUT → CALCULATION → OUTPUT
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <p>
+            An Interactive Learning Platform for Forward Kinematics
+        </p>
+
+        <p>
+            CSC4702/CCS4702 |
+            ROBOTIC SYSTEM DEVELOPMENT SEM1 2026/2027 
+        </p>
+
+        <p class="copyright">
+            © 2026 ROBOPUTRA. Educational Group Project.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
