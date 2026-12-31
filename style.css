@@ -1566,3 +1566,243 @@ footer p {
         gap: 15px;
     }
 }
+
+
+/* ========================================
+   REFLECTION PAGE
+======================================== */
+
+.reflection-hero {
+    text-align: center;
+    padding: 90px 10% 65px;
+    background: var(--light-bg);
+}
+
+.reflection-hero h1 {
+    color: var(--navy);
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    margin: 12px 0;
+}
+
+.reflection-hero > p:not(.section-tag) {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.reflection-meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.meta-item {
+    background: var(--white);
+    border: 1px solid #e5ebf1;
+    border-radius: 14px;
+    padding: 18px 20px;
+}
+
+.meta-item span {
+    display: block;
+    color: #159b8b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    margin-bottom: 6px;
+}
+
+.meta-item strong {
+    color: var(--navy);
+    font-size: 0.92rem;
+    line-height: 1.4;
+}
+
+.reflection-section {
+    padding: 75px 10%;
+    background: var(--white);
+}
+
+.reflection-alt {
+    background: var(--light-bg);
+}
+
+.reflection-heading {
+    margin-bottom: 35px;
+    max-width: 780px;
+}
+
+.reflection-heading h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin: 12px 0;
+}
+
+.reflection-heading > p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.reflection-dual-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.reflection-card,
+.reflection-level-card,
+.role-card {
+    background: var(--white);
+    border: 1px solid #e5ebf1;
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.25s ease;
+}
+
+.reflection-section:not(.reflection-alt) .reflection-card,
+.reflection-section:not(.reflection-alt) .role-card {
+    background: #fafcfe;
+}
+
+.reflection-level-card:hover,
+.role-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(16, 36, 61, 0.08);
+}
+
+.card-badge {
+    display: inline-block;
+    padding: 4px 11px;
+    border-radius: 20px;
+    background: #e2f4f0;
+    color: #159b8b;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.reflection-card h3,
+.reflection-level-card h3,
+.role-card h3 {
+    color: var(--navy);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.reflection-card p,
+.reflection-level-card p,
+.role-card p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+.reflection-card p + p,
+.reflection-level-card p + p {
+    margin-top: 14px;
+}
+
+.reflection-levels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.reflection-level-card h3 {
+    margin: 12px 0 10px;
+}
+
+.reflection-level-card .level-tag {
+    margin-bottom: 16px;
+}
+
+.team-roles-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.role-matric {
+    display: inline-block;
+    color: #159b8b;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 6px;
+}
+
+.role-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: #e2f4f0;
+    color: #207d72;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.reflection-conclusion {
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 18px;
+    padding: 50px;
+}
+
+.reflection-conclusion .eyebrow {
+    color: var(--teal);
+}
+
+.reflection-conclusion h2 {
+    color: var(--white);
+    font-size: 2rem;
+    margin: 14px 0 20px;
+}
+
+.reflection-conclusion p {
+    color: #c5d2e0;
+    line-height: 1.85;
+    max-width: 850px;
+    margin-bottom: 16px;
+}
+
+.reflection-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+@media (max-width: 950px) {
+    .reflection-meta {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reflection-dual-grid,
+    .reflection-levels-grid,
+    .team-roles-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .reflection-hero {
+        padding: 65px 7% 45px;
+    }
+
+    .reflection-section {
+        padding: 55px 7%;
+    }
+
+    .reflection-meta {
+        grid-template-columns: 1fr;
+    }
+
+    .reflection-conclusion {
+        padding: 32px 24px;
+    }
+}

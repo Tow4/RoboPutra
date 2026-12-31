@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROBOPUTRA | Reflection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="videos.html">Video Lessons</a></li>
+                <li><a href="simulator.html">FK Simulator</a></li>
+                <li><a href="concepts.html">FK Explained</a></li>
+                <li><a href="reflection.html" class="active">Reflection</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="reflection-hero">
+            <p class="section-tag">PROJECT REFLECTION · GROUP 2</p>
+            <h1>Reflecting on ROBOPUTRA</h1>
+            <p>
+                Insights, design decisions, and lessons learned from translating
+                Forward Kinematics into an accessible, multi-level robotics
+                learning experience.
+            </p>
+
+            <div class="reflection-meta">
+                <div class="meta-item">
+                    <span>COURSE</span>
+                    <strong>CCS4702-2 Robotic System Development</strong>
+                </div>
+                <div class="meta-item">
+                    <span>FACULTY</span>
+                    <strong>FSKTM · Universiti Putra Malaysia</strong>
+                </div>
+                <div class="meta-item">
+                    <span>SEMESTER</span>
+                    <strong>Semester 1 2026/2027 (Group 2)</strong>
+                </div>
+                <div class="meta-item">
+                    <span>LECTURER</span>
+                    <strong>Dr. Nazleen Syahira Binti Mohd Suhaimi</strong>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECT AIM & VISUAL APPROACH -->
+        <section class="reflection-section">
+            <div class="reflection-heading">
+                <span class="level-label">01 · VISION &amp; DESIGN APPROACH</span>
+                <h2>Making Forward Kinematics Accessible</h2>
+            </div>
+
+            <div class="reflection-dual-grid">
+                <article class="reflection-card">
+                    <span class="card-badge">PROJECT AIM</span>
+                    <h3>Bridging Theory and Practice</h3>
+                    <p>
+                        The aim of this project is to introduce the concept of
+                        Forward Kinematics in robotics to different audiences by
+                        creating educational videos. Our main objective is to
+                        make robotics knowledge easier to understand by adapting
+                        explanations according to each audience's level of
+                        understanding.
+                    </p>
+                    <p>
+                        Beyond teaching students how to calculate the position
+                        of a robot's hand from the motion of its joints, we also
+                        wanted to demonstrate that robotics concepts apply not
+                        only in theory, but also in real-life examples such as
+                        autonomous robots and automated systems in industry.
+                    </p>
+                </article>
+
+                <article class="reflection-card">
+                    <span class="card-badge">VISUAL ANCHOR</span>
+                    <h3>RoboArm &amp; the Green Cup</h3>
+                    <p>
+                        One of our core goals was to make Forward Kinematics
+                        more engaging and approachable, especially for students
+                        who are unfamiliar with robotics. We chose a two-link
+                        robot arm called <strong>RoboArm</strong> as our primary
+                        visual example across the entire video series because
+                        its simple design is easy to follow without immediately
+                        requiring complex formulas.
+                    </p>
+                    <p>
+                        To keep the scenario relatable, we introduced a
+                        <strong>green cup</strong> as the target object. This
+                        helps viewers clearly see how the robot arm reaches
+                        toward an object and how joint angles directly influence
+                        the gripper's final position.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- THREE COMMUNICATION LEVELS -->
+        <section class="reflection-section reflection-alt">
+            <div class="reflection-heading">
+                <span class="level-label">02 · COMMUNICATION STRATEGY</span>
+                <h2>Adapting One Concept for Three Audiences</h2>
+                <p>
+                    Our communication approach was customized across three
+                    learning levels so that every group of learners can build
+                    understanding according to their prior knowledge and skill.
+                </p>
+            </div>
+
+            <div class="reflection-levels-grid">
+
+                <article class="reflection-level-card">
+                    <span class="level-number">VIDEO 01 · AGES 13–15</span>
+                    <h3>Junior School Learners</h3>
+                    <span class="level-tag">VISUAL &amp; INTUITIVE</span>
+                    <p>
+                        Centred on an easy-to-understand, visual explanation of
+                        Forward Kinematics. We introduced core robotics terms—
+                        <strong>joints</strong>, <strong>links</strong>, and
+                        <strong>end-effector</strong>—using the human arm as an
+                        everyday analogy.
+                    </p>
+                    <p>
+                        To illustrate how the robot's hand moves when its
+                        shoulder and elbow rotate, we demonstrated with a
+                        cardboard or LEGO robot arm. Complicated mathematics
+                        were intentionally left out so younger students could
+                        grasp the concept through observation and demonstration.
+                    </p>
+                </article>
+
+                <article class="reflection-level-card">
+                    <span class="level-number">VIDEO 02 · HIGH SCHOOL &amp; PRE-U</span>
+                    <h3>High School &amp; Pre-University</h3>
+                    <span class="level-tag">GEOMETRY &amp; TRIGONOMETRY</span>
+                    <p>
+                        Building on students' mathematical background, we
+                        introduced a 2D coordinate grid, link lengths, joint
+                        angles, and basic trigonometry using sine and cosine
+                        functions to compute the gripper's position.
+                    </p>
+                    <p>
+                        We worked through a concrete example using a
+                        <strong>30° shoulder angle</strong> and a
+                        <strong>20° elbow angle</strong> to determine the final
+                        coordinates, and included a mini challenge inviting
+                        viewers to predict where the robot would reach before
+                        revealing the answer.
+                    </p>
+                </article>
+
+                <article class="reflection-level-card">
+                    <span class="level-number">VIDEO 03 · ADVANCED</span>
+                    <h3>Undergraduates &amp; Professionals</h3>
+                    <span class="level-tag">MATRICES &amp; SIMULATION</span>
+                    <p>
+                        Geared toward university students and professionals,
+                        this lesson advances the topic by introducing
+                        <strong>homogeneous transformation matrices</strong> to
+                        mathematically describe both rotation and translation
+                        for end-effector position and orientation.
+                    </p>
+                    <p>
+                        The calculations are paired with a simulation program to
+                        provide a rigorous technical understanding, completing a
+                        progression that presents the same robotics topic at
+                        increasing levels of complexity.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- COLLABORATION & TEAMWORK -->
+        <section class="reflection-section">
+            <div class="reflection-heading">
+                <span class="level-label">03 · COLLABORATION &amp; TEAMWORK</span>
+                <h2>Unified Execution Across the Team</h2>
+                <p>
+                    Collaboration and teamwork were essential throughout the
+                    project. While each team member led different parts of the
+                    video series, we maintained consistent visuals—using the
+                    same RoboArm design, link colours, and green cup target
+                    object—so the series feels like one continuous learning
+                    journey rather than separate topics.
+                </p>
+            </div>
+
+            <div class="team-roles-grid">
+
+                <article class="role-card">
+                    <span class="role-matric">227286</span>
+                    <h3>Ahmad Afiq Bin Fahmi Azar</h3>
+                    <span class="role-tag">Video 1 · Beginner</span>
+                    <p>
+                        Led Video 1 covering Forward Kinematics fundamentals,
+                        human-arm analogies, and hands-on physical
+                        demonstrations for junior learners.
+                    </p>
+                </article>
+
+                <article class="role-card">
+                    <span class="role-matric">227730</span>
+                    <h3>Nur Qystina Syafiera Binti Abdullah</h3>
+                    <span class="role-tag">Video 2 · Intermediate</span>
+                    <p>
+                        Led Video 2 explaining how geometry and trigonometry
+                        (sine and cosine) are used to calculate end-effector
+                        coordinates, including the interactive mini challenge.
+                    </p>
+                </article>
+
+                <article class="role-card">
+                    <span class="role-matric">227513</span>
+                    <h3>Muhamad Towa Bin Muhamad Buhari</h3>
+                    <span class="role-tag">Video 3 · Advanced</span>
+                    <p>
+                        Led Video 3 introducing the advanced mathematical
+                        approach with homogeneous transformation matrices and
+                        simulation-based demonstrations.
+                    </p>
+                </article>
+
+                <article class="role-card">
+                    <span class="role-matric">228729</span>
+                    <h3>Nurain Aisyah Binti Mohd Faizal</h3>
+                    <span class="role-tag">Overall Project &amp; Outcomes</span>
+                    <p>
+                        Contributed across the entire group project, supporting
+                        coordination, visual continuity, and overall project
+                        deliverables and outcomes.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- OVERALL REFLECTION / TAKEAWAYS -->
+        <section class="reflection-section reflection-alt">
+            <div class="reflection-conclusion">
+                <span class="eyebrow">04 · OVERALL REFLECTION</span>
+                <h2>What This Project Taught Us</h2>
+                <p>
+                    Overall, this project enabled us to appreciate the
+                    importance of translating technical knowledge for diverse
+                    audiences. We learned that simply presenting information is
+                    not enough to explain a complex robotics concept—effective
+                    communication requires understanding the audience's
+                    background, choosing relatable examples, and crafting clear
+                    visual materials.
+                </p>
+                <p>
+                    Although producing a multi-level video series demands
+                    careful planning and coordination, working together as a
+                    team allowed us to combine our strengths and ideas into
+                    something far more engaging and educational. We hope
+                    ROBOPUTRA helps students see how mathematics powers the
+                    movement and operation of robots while sparking lasting
+                    curiosity in robotics.
+                </p>
+
+                <div class="reflection-actions">
+                    <a href="videos.html" class="btn-primary">
+                        Watch Video Lessons →
+                    </a>
+                    <a href="simulator.html" class="btn-secondary">
+                        Try FK Simulator
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            ROBOPUTRA<span>.</span>
+        </a>
+
+        <p>
+            An Interactive Learning Platform for Forward Kinematics
+        </p>
+
+        <p>
+            CSC4702/CCS4702 |
+            ROBOTIC SYSTEM DEVELOPMENT SEM1 2026/2027 
+        </p>
+
+        <p class="copyright">
+            © 2026 ROBOPUTRA. Educational Group Project.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

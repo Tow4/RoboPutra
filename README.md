@@ -34,6 +34,9 @@ Provides educational videos for beginner, intermediate, and advanced learners.
 ### Interactive Simulator
 Allows users to adjust two robot joint angles and link lengths to observe the resulting end-effector position.
 
+### Reflection
+Presents the team's reflection on designing ROBOPUTRA, adapting explanations across three audiences, and collaborating on the video series.
+
 ### About
 Introduces the project, its objectives, acknowledgments, and references.
 
@@ -71,6 +74,7 @@ Robotics-Education-Website/
 ├── concepts.html
 ├── videos.html
 ├── simulator.html
+├── reflection.html
 ├── about.html
 ├── style.css
 ├── script.js
