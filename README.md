@@ -69,7 +69,7 @@ Where:
 ## 6. Project Structure
 
 ```text
-Robotics-Education-Website/
+RoboPutra/
 ├── index.html
 ├── concepts.html
 ├── videos.html
@@ -93,7 +93,7 @@ Robotics-Education-Website/
 
 ## 8. Live Website
 
-[Visit ROBOPUTRA](https://eichaaaaisyah.github.io/roboputra/)
+[Visit ROBOPUTRA](https://tow4.github.io/RoboPutra/)
 
 ## 9. Contributors
 
